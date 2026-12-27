@@ -1,0 +1,208 @@
+{
+  "savedOn": "2026-12-27",
+  "projects": [
+    {
+      "id": "69b628ee86be2c559d92d8c1",
+      "title": "Seed Management Web Application",
+      "summary": "Full-stack application for managing seed inventory, lifecycle tracking, and distribution workflows with secure role-based access and real-time front-end dashboards.",
+      "points": [
+        "Role-based Authentication (RBAC)",
+        "Spring Boot REST APIs + Hibernate/JPA",
+        "Angular dashboards & responsive UI",
+        "Inventory & lifecycle tracking workflows"
+      ],
+      "picture": "",
+      "codeUrl": "",
+      "demoUrl": "https://seedexpert.codelabx.work",
+      "tags": [
+        "Angular",
+        "Spring Boot",
+        "REST APIs",
+        "JPA",
+        "RBAC",
+        "Postgres"
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "cognizant",
+      "company": "Cognizant",
+      "title": "Software Developer",
+      "logo": "",
+      "start": "2026-07",
+      "end": "present",
+      "tasks": [
+        "Develop and maintain Java and Spring Boot services supporting banking operations, financial workflows, payment tracking, and transaction processing.",
+        "Integrate banking applications with Open Access Connect, implementing API connectivity, request and response mapping, and error handling to support communication between systems.",
+        "Upgrade applications to Spring Boot 4, addressing dependency compatibility, adapting existing configurations and code, and validating functionality through regression testing.",
+        "Investigate and remediate application security vulnerabilities by updating affected dependencies, implementing code fixes, and verifying that changes preserve existing functionality.",
+        "Develop RESTful interfaces and service-layer components using Spring Data JPA and Hibernate, with attention to business validation, transaction integrity, and maintainability.",
+        "Maintain Kafka-based messaging and PostgreSQL, MySQL and MongoDB persistence components, troubleshooting event-processing issues and improving database interactions.",
+        "Create and maintain automated tests using JUnit and Mockito, validate API behavior with Postman, and diagnose application issues through log analysis and debugging.",
+        "Collaborate with cross-functional teams during Agile delivery, contributing to code reviews, release preparation, application maintenance, and technical documentation."
+      ],
+      "techStack": [
+        "Java",
+        "Spring Boot",
+        "Spring Data JPA",
+        "Hibernate",
+        "REST APIs",
+        "Microservices",
+        "Kafka",
+        "MongoDB",
+        "PostgreSQL",
+        "Git",
+        "Docker",
+        "JUnit",
+        "Mockito",
+        "Postman",
+        "Bruno",
+        "Agile/Scrum"
+      ]
+    },
+    {
+      "id": "possa",
+      "company": "POSSA",
+      "title": "Software Developer",
+      "logo": "",
+      "start": "2025-08",
+      "end": "2026-07",
+      "tasks": [
+        "Designed and developed a full stack financial application to manage association-based loan operations, including user management, loan tracking, and invoice processing workflows.",
+        "Implemented secure authentication and authorization using Keycloak with role-based access control to manage administrative and user level permissions.",
+        "Developed backend services using Spring Boot to handle loan lifecycle management, payment tracking, and financial transaction processing.",
+        "Built RESTful APIs to support loan management, invoice generation, and user role operations ensuring clean separation of concerns.",
+        "Designed relational database schema using PostgreSQL to manage financial data, user records, and transactional consistency.",
+        "Developed responsive frontend using Angular.",
+        "Implemented invoice generation and partial payment tracking ensuring accurate financial calculations and reporting capabilities.",
+        "Integrated frontend and backend layers ensuring consistent data flow and seamless user experience.",
+        "Performed testing, debugging, and performance optimization to improve application responsiveness and stability."
+      ],
+      "techStack": [
+        "Java",
+        "Spring Boot",
+        "Hibernate",
+        "REST APIs",
+        "Microservices",
+        "Keycloak",
+        "Angular",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Git",
+        "Docker"
+      ]
+    },
+    {
+      "id": "capturerx",
+      "company": "CaptureRx",
+      "title": "Software Developer",
+      "logo": "https://res.cloudinary.com/de1yfkbh6/image/upload/f_auto,q_auto,c_limit,w_128/v1773346243/Daly%20Page/mil2rutmfaqeewyhpbkf.jpg",
+      "start": "2022-10",
+      "end": "2025-07",
+      "tasks": [
+        "Design and develop Spring Boot–based backend services supporting healthcare payment and prescription workflows.",
+        "Build and consume RESTful APIs to enable secure communication across microservices.",
+        "Implement service-layer business logic using Hibernate and JPA, including validation and error handling.",
+        "Contribute to microservices architecture, supporting service configuration and inter-service communication.",
+        "Implement and support Kafka-based event streaming for asynchronous processing.",
+        "Work with relational databases to manage data persistence and optimize queries.",
+        "Integrate backend services with Angular user interfaces.",
+        "Worked with MongoDB to store, retrieve, and manage application data.",
+        "Write and execute unit and integration tests using JUnit, Mockito, and Postman.",
+        "Troubleshoot application issues through debugging, log analysis, and refactoring.",
+        "Participate in Agile Scrum processes, release support, and technical documentation."
+      ],
+      "techStack": [
+        "Java",
+        "Spring Boot",
+        "Spring Data JPA",
+        "Hibernate",
+        "REST APIs",
+        "Microservices",
+        "Kafka",
+        "MySQL",
+        "PostgreSQL",
+        "NoSQL",
+        "Angular",
+        "React",
+        "Bootstrap",
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "JUnit",
+        "MongoDB",
+        "Mockito",
+        "Postman",
+        "Agile/Scrum"
+      ]
+    },
+    {
+      "id": "accenture",
+      "company": "Accenture",
+      "title": "Software Developer",
+      "logo": "https://res.cloudinary.com/de1yfkbh6/image/upload/f_auto,q_auto,c_limit,w_128/v1773346601/Daly%20Page/ompf23valukdkt7njiyy.jpg",
+      "start": "2021-05",
+      "end": "2022-10",
+      "tasks": [
+        "Developed and maintained Java-based enterprise applications using Spring Boot, Spring MVC, and Hibernate.",
+        "Designed and implemented RESTful APIs to support integration between backend services and external systems.",
+        "Contributed to microservices-based components, supporting modular design and service scalability.",
+        "Implemented persistence logic using Hibernate and Spring Data JPA, ensuring transactional integrity.",
+        "Supported Kafka-based asynchronous messaging for event-driven communication between services.",
+        "Worked with MySQL and PostgreSQL to perform CRUD operations and optimize queries.",
+        "Integrated backend services with Angular and Bootstrap-based UI components.",
+        "Performed structured debugging and root-cause analysis to resolve functional and performance issues.",
+        "Assisted with CI/CD pipelines, build validation, and controlled deployments.",
+        "Participated in Agile Scrum ceremonies, including sprint planning, reviews, and documentation."
+      ],
+      "techStack": [
+        "Java",
+        "Spring Boot",
+        "Spring MVC",
+        "Spring Data JPA",
+        "Hibernate",
+        "REST APIs",
+        "Microservices",
+        "Kafka",
+        "MySQL",
+        "PostgreSQL",
+        "Angular",
+        "Bootstrap",
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Agile/Scrum"
+      ]
+    },
+    {
+      "id": "willantechnologies",
+      "company": "Willan Technologies",
+      "title": "Software Developer",
+      "logo": "https://res.cloudinary.com/de1yfkbh6/image/upload/f_auto,q_auto,c_limit,w_128/v1781669016/Daly%20Page/mivf0wcznvbxxsif6pa6.jpg",
+      "start": "2020-01",
+      "end": "2021-05",
+      "tasks": [
+        "Maintained and enhanced web applications to improve performance, usability, and system reliability.",
+        "Developed backend logic and application features using Java and web technologies based on business requirements.",
+        "Translated client requirements into application design and functional implementations.",
+        "Improved application performance through debugging, refactoring, and code optimization.",
+        "Developed responsive user interfaces using HTML, CSS, JavaScript, and Bootstrap.",
+        "Supported database operations including query writing, updates, and performance tuning.",
+        "Collaborated with stakeholders to deliver enhancements aligned with business goals.",
+        "Assisted in testing, debugging, and deployment of web applications."
+      ],
+      "techStack": [
+        "Java",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap",
+        "MySQL",
+        "Git"
+      ]
+    }
+  ]
+}

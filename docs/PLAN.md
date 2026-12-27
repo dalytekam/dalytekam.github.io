@@ -13,8 +13,8 @@ projects and experience in the existing admin app without touching this repo.
 ### `dalytekam.github.io` (this repo, public, GitHub)
 
 - Served by GitHub Pages at `dalytekam.com`, with Cloudflare in front.
-- `index.html` shows "Maintenance in progress". The old portfolio is still in the
-  file, commented out. It is plain HTML and SCSS with 11 hardcoded projects, and
+- `master` shows "Maintenance in progress". The old portfolio is still in its
+  `index.html`, commented out. It is plain HTML and SCSS with 11 hardcoded projects, and
   nothing in it calls an API.
 - Of those projects, four demo links return 404: Blog Post, Inventory Manager,
   Random Quotes and Fast Typing.
@@ -75,6 +75,13 @@ show it until the refresh finishes.
 | Intro, about, skills, education, links | `src/content/profile.js` | Commit here |
 | Resume | `public/resume.pdf` | Commit here |
 
+### Jobs from the resume, for now
+
+The API lacks the two newest jobs (Cognizant and POSSA) and has older text for the
+other three. `src/content/resumeJobs.js` holds the resume's version, which is used
+until each job is saved in the admin app. That file explains the rule and when to
+delete it.
+
 ### Data shapes
 
 - **Project:** `_id`, `title`, `description` (list; the first item is the summary,
@@ -90,7 +97,8 @@ read, or a year before 1950, is left off the page rather than shown wrong.
 
 React, Vite and Tailwind CSS, the same as the admin app and the stack fixed in the
 `dalywebsite` constitution. A small build script renders the page to HTML with
-React's own server renderer, so no extra framework is needed. That constitution also
+React's own server renderer, so no extra framework is needed. The one extra dependency is
+the font package, so that pages do not load fonts from Google. That constitution also
 rules out automated tests, so each phase below has a manual check.
 
 ```text
@@ -100,6 +108,7 @@ scripts/fetch-content.js   writes src/data/content.json
 scripts/prerender.js       renders the built page to HTML
 src/api/content.js         fetch and clean API data
 src/content/profile.js     intro, about, skills, education, links
+src/content/resumeJobs.js  resume jobs, until the API has them
 src/data/content.json      generated snapshot
 src/components/            Hero, About, Experience, Projects, Skills, Contact
 .github/workflows/deploy.yml
@@ -162,9 +171,10 @@ and still shows all content with the API blocked in the browser.
 
 ### Phase 4: Launch
 
-- **F10.** Add the deploy workflow. It runs on a push to `master`, by hand, and once a
-  day to renew the snapshot. In the repo settings, set Pages to deploy from GitHub
-  Actions and check that the custom domain is still set.
+- **F10.** The deploy workflow. It runs on a push to `master`, by hand, and once a
+  day to renew the snapshot. **Before merging**, set Pages to deploy from GitHub
+  Actions in the repo settings and check that the custom domain is still set. If this
+  is skipped, Pages serves the unbuilt source and the site is blank.
 - **F11.** Add the title, description, share image, favicon, sitemap and 404 page.
 - **F12.** Merge to `master` once Daly approves, which replaces the maintenance page.
 
@@ -192,6 +202,5 @@ A page per project, a contact form, a blog, privacy-friendly visitor statistics.
 
 | Choice | Default | Reason |
 |---|---|---|
-| Phone number | Left off, including in the resume PDF | Public pages get scraped; email and LinkedIn are enough |
-| The 11 old projects | Left off until Daly picks which to keep | Four have dead demos, and newer work is stronger evidence |
+| Phone number | Left off the page | Public pages get scraped; email and LinkedIn are enough |
 | Resume | PDF in this repo | The old link opened a Google Doc |

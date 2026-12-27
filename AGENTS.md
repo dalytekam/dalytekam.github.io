@@ -32,6 +32,13 @@ wrong, correct the plan too.
 - **Projects and experience are edited in the admin app**, not in this repo.
   `src/data/content.json` is generated; do not edit it by hand.
 
+## Commands
+
+- `npm run dev`: local site at http://localhost:5173, the local address the API accepts
+- `npm run content`: renew `src/data/content.json` from the API
+- `npm run build`: build and prerender to `dist/`
+- `npm run lint`: must pass before a commit
+
 ## Stack and style
 
 These follow the rules Daly set in `dalywebsite/.specify/memory/constitution.md`.
