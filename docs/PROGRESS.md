@@ -3,7 +3,7 @@
 What each task means is in [PLAN.md](PLAN.md). Update this file in the same commit
 as the work.
 
-**Next up:** B1 in `dalywebsite`, then F12 when Daly approves the page.
+**Live since 2026-12-27.** Next up: B1 in `dalywebsite`, then F8 when Daly sends projects.
 
 ## Tasks
 
@@ -28,14 +28,13 @@ as the work.
 - [ ] F9 Resume PDF and photo (photo done)
 
 ### Phase 4: Launch
-- [ ] F10 Deploy workflow and Pages setting (workflow pushed; Daly still has to set the
-  Pages source to GitHub Actions, which must happen before the merge)
+- [x] F10 Deploy workflow and Pages setting
 - [x] F11 Metadata, share image, sitemap, 404
-- [ ] F12 Merge and check the live site
+- [x] F12 Merge and check the live site (the browser refresh there still needs B1)
 
 ## Waiting on Daly
 
-- Approval of the page and its text, and the Pages setting in F10
+- `https://dalytekam.com` added to the API's allowed origins (B1)
 - New projects, with material
 - A real screenshot of the Seed Management app. The API has a portrait of Daly instead,
   which the site leaves out (`WRONG_PICTURES` in `src/api/content.js`).
@@ -66,3 +65,7 @@ Record only what Daly decided. Defaults that Daly has not confirmed are in the p
   1440 px, with the API blocked, with an offline build, and with an API edit showing up
   after a reload. Not yet checked: Lighthouse, and the refresh from dalytekam.com,
   which needs B1.
+- 2026-12-27: Daly approved the launch and the site went live. On dalytekam.com the page,
+  links, 404 page and other project sites work. Lighthouse on mobile: performance 100,
+  accessibility 100, best practices 96, SEO 100. The API still refuses the live address,
+  so visitors see the saved copy.
