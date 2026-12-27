@@ -82,7 +82,8 @@ const mergeJobs = (apiJobs) => {
     const key = toKey(job.company)
     const fromResume = jobs.get(key)
     const isNewer = updatedAt > RESUME_DATE
-    jobs.set(key, fromResume && !isNewer ? { ...fromResume, company: job.company, logo: job.logo } : job)
+    const logo = job.logo || fromResume?.logo || ''
+    jobs.set(key, fromResume && !isNewer ? { ...fromResume, company: job.company, logo } : { ...job, logo })
   }
 
   return [...jobs]

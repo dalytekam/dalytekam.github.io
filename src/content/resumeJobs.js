@@ -13,7 +13,8 @@ export const resumeJobs = [
   {
     company: 'Cognizant',
     title: 'Software Developer',
-    logo: '',
+    // Daly said the Cognizant job is the P2P Softtek one and asked for that logo.
+    logo: '/logos/p2p-softtek.png',
     start: '2026-07',
     end: 'present',
     tasks: [
