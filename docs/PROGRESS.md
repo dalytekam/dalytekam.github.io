@@ -54,6 +54,9 @@ Record only what Daly decided. Defaults that Daly has not confirmed are in the p
 - 2026-12-27: Use the logos from cognizant.com and possa.com on those jobs. Cognizant's
   replaces the P2P Softtek logo.
 - 2026-12-27: Do not mention Austin.
+- 2026-12-27: The profile photo shows Daly in a white dress shirt. The shirt was added with
+  an image tool at Daly's request; the head is from the original photo, which is
+  `images/Daly picture.jpg` in commit 27cdadd.
 - 2026-12-27: The resume is the source for experience, technologies and skills.
 
 ## Log
