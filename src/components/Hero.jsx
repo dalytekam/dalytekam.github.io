@@ -23,9 +23,9 @@ function Hero({ jobs, today }) {
           <img
             src={photo}
             alt="Daly Tekam"
-            width="720"
-            height="900"
-            className="h-auto w-36 rounded-md md:w-64"
+            width="800"
+            height="1000"
+            className="-mb-6 -ml-5 h-auto w-60 md:-mt-10 md:-mr-6 md:mb-0 md:ml-0 md:w-96"
           />
         </div>
         <CareerChart jobs={jobs} today={today} />
