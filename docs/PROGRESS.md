@@ -28,9 +28,8 @@ as the work.
 - [ ] F9 Resume PDF and photo (photo done)
 
 ### Phase 4: Launch
-- [ ] F10 Deploy workflow and Pages setting (workflow written but not on GitHub yet: the
-  access token on Daly's machine lacks the `workflow` scope. It is the last local commit
-  on `docs/site-plan`. Do not merge without it.)
+- [ ] F10 Deploy workflow and Pages setting (workflow pushed; Daly still has to set the
+  Pages source to GitHub Actions, which must happen before the merge)
 - [x] F11 Metadata, share image, sitemap, 404
 - [ ] F12 Merge and check the live site
 
