@@ -36,7 +36,6 @@ as the work.
 
 ## Waiting on Daly
 
-- Whether the Cognizant job should also show the name P2P Softtek
 - Approval of the page and its text, and the Pages setting in F10
 - New projects, with material
 - A real screenshot of the Seed Management app. The API has a portrait of Daly instead,
@@ -51,7 +50,10 @@ Record only what Daly decided. Defaults that Daly has not confirmed are in the p
 - 2026-12-27: The site is hosted on GitHub Pages and gets projects and experience
   from `dalywebsite`.
 - 2026-12-27: None of the 11 old projects are kept. Daly will send new ones.
-- 2026-12-27: The P2P Softtek logo goes on the Cognizant job.
+- 2026-12-27: The Cognizant job is the P2P Softtek one.
+- 2026-12-27: Use the logos from cognizant.com and possa.com on those jobs. Cognizant's
+  replaces the P2P Softtek logo.
+- 2026-12-27: Do not mention Austin.
 - 2026-12-27: The resume is the source for experience, technologies and skills.
 
 ## Log

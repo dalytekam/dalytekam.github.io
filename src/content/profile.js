@@ -1,7 +1,7 @@
 // Everything here comes from Daly's resume. Do not add claims it does not support.
 export const profile = {
   name: 'Daly Tekam',
-  role: 'Full stack Java developer in Austin, Texas',
+  role: 'Full stack Java developer',
   intro: 'I build Spring Boot services for banking, healthcare payments and lending.',
   about: [
     'I have more than six years of experience building enterprise and financial applications. Most of my work is on the back end: REST APIs, microservices and Kafka messaging in Java and Spring Boot, with PostgreSQL, MySQL or MongoDB behind them. I also build the interfaces that use them, in Angular and React.',
