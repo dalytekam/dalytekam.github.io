@@ -34,13 +34,10 @@ as the work.
 
 ## Waiting on Daly
 
-- Restart `dalywebsiteback`. `https://dalytekam.com` is in `CORS_ORIGIN` since 2026-12-28,
-  but the API reads it only when it starts (B1).
 - New projects, with material
 - A real screenshot of the Seed Management app. The API has a portrait of Daly instead,
   which the site leaves out (`WRONG_PICTURES` in `src/api/content.js`).
 - Resume as a PDF, with or without the phone number
-- Whether CaptureRx, Accenture and Willan in the API should be changed to match the resume
 
 ## Decisions
 
@@ -75,5 +72,5 @@ Record only what Daly decided. Defaults that Daly has not confirmed are in the p
   accessibility 100, best practices 96, SEO 100. The API still refuses the live address,
   so visitors see the saved copy.
 - 2026-12-28: Removed the resume's job list from the code, so jobs come only from the API.
-  Cognizant and POSSA are in the API since 2026-12-28. Merge once Daly decides about the
-  other three: until they are updated, this shows their older text instead of the resume's.
+  With Daly's approval, the API now holds all five jobs with the resume's text, and its CORS
+  setting includes dalytekam.com. The API is redeployed the same day so that it takes effect.
