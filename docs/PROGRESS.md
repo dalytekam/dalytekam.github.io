@@ -58,6 +58,8 @@ Record only what Daly decided. Defaults that Daly has not confirmed are in the p
   an image tool at Daly's request; the head is from the original photo, which is
   `images/Daly picture.jpg` in commit 27cdadd.
 - 2026-12-27: The resume is the source for experience, technologies and skills.
+- 2026-12-28: The page gets experience and projects from the API only. The resume's jobs
+  are entered there.
 
 ## Log
 
@@ -71,3 +73,6 @@ Record only what Daly decided. Defaults that Daly has not confirmed are in the p
   links, 404 page and other project sites work. Lighthouse on mobile: performance 100,
   accessibility 100, best practices 96, SEO 100. The API still refuses the live address,
   so visitors see the saved copy.
+- 2026-12-28: Removed the resume's job list from the code, so jobs come only from the API.
+  Do not merge this until the API returns all five jobs, or Cognizant and POSSA disappear
+  from the page. Daly has a script that enters them.

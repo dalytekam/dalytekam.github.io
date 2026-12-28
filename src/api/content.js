@@ -1,6 +1,5 @@
 // Reads projects and experience from the API and cleans them for display.
 // Runs both in the browser and in scripts/fetch-content.js.
-import { RESUME_DATE, resumeJobs } from '../content/resumeJobs.js'
 
 const API_URL = 'https://dalyadminapi.codelabx.work/api/v1'
 const EARLIEST_YEAR = 1950
@@ -64,6 +63,7 @@ const cleanProject = (project) => {
 }
 
 const cleanJob = (job) => ({
+  id: toKey(cleanText(job.companyName)),
   company: cleanText(job.companyName),
   title: cleanText(job.jobTitle),
   logo: resizeImage(job.companyLogo?.url, 128),
@@ -71,25 +71,7 @@ const cleanJob = (job) => ({
   techStack: cleanList(job.techStack),
   start: cleanMonth(job.startDate),
   end: cleanMonth(job.endDate),
-  updatedAt: cleanText(job.updatedAt),
 })
-
-// Combines the API's jobs with the resume, whichever is newer. See src/content/resumeJobs.js.
-const mergeJobs = (apiJobs) => {
-  const jobs = new Map(resumeJobs.map((job) => [toKey(job.company), job]))
-
-  for (const { updatedAt, ...job } of apiJobs) {
-    const key = toKey(job.company)
-    const fromResume = jobs.get(key)
-    const isNewer = updatedAt > RESUME_DATE
-    const logo = job.logo || fromResume?.logo || ''
-    jobs.set(key, fromResume && !isNewer ? { ...fromResume, company: job.company, logo } : { ...job, logo })
-  }
-
-  return [...jobs]
-    .map(([id, job]) => ({ id, ...job }))
-    .sort((a, b) => b.start.localeCompare(a.start))
-}
 
 const fetchList = async (path, timeout) => {
   const response = await fetch(`${API_URL}/${path}?display=true`, {
@@ -111,6 +93,9 @@ export const fetchContent = async (timeout = 5000) => {
   return {
     savedOn: new Date().toISOString().slice(0, 10),
     projects: projects.map(cleanProject).filter((project) => project.title),
-    experiences: mergeJobs(experiences.map(cleanJob).filter((job) => job.company)),
+    experiences: experiences
+      .map(cleanJob)
+      .filter((job) => job.company)
+      .sort((a, b) => b.start.localeCompare(a.start)),
   }
 }

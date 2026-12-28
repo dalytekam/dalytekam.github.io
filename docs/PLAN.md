@@ -75,13 +75,6 @@ show it until the refresh finishes.
 | Intro, about, skills, education, links | `src/content/profile.js` | Commit here |
 | Resume | `public/resume.pdf` | Commit here |
 
-### Jobs from the resume, for now
-
-The API lacks the two newest jobs (Cognizant and POSSA) and has older text for the
-other three. `src/content/resumeJobs.js` holds the resume's version, which is used
-until each job is saved in the admin app. That file explains the rule and when to
-delete it.
-
 ### Data shapes
 
 - **Project:** `_id`, `title`, `description` (list; the first item is the summary,
@@ -108,7 +101,6 @@ scripts/fetch-content.js   writes src/data/content.json
 scripts/prerender.js       renders the built page to HTML
 src/api/content.js         fetch and clean API data
 src/content/profile.js     intro, about, skills, education, links
-src/content/resumeJobs.js  resume jobs, until the API has them
 src/data/content.json      generated snapshot
 src/components/            Hero, About, Experience, Projects, Skills, Contact
 .github/workflows/deploy.yml
