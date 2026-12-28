@@ -34,6 +34,7 @@ as the work.
 
 ## Waiting on Daly
 
+- Restart the API so that it reads the new CORS setting (B1)
 - New projects, with material
 - A real screenshot of the Seed Management app. The API has a portrait of Daly instead,
   which the site leaves out (`WRONG_PICTURES` in `src/api/content.js`).
@@ -73,4 +74,5 @@ Record only what Daly decided. Defaults that Daly has not confirmed are in the p
   so visitors see the saved copy.
 - 2026-12-28: Removed the resume's job list from the code, so jobs come only from the API.
   With Daly's approval, the API now holds all five jobs with the resume's text, and its CORS
-  setting includes dalytekam.com. The API is redeployed the same day so that it takes effect.
+  setting includes dalytekam.com. That setting needs an API restart, which
+  has not happened yet, so the live page still shows the saved copy.
